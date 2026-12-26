@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.6.2",
+  "date": "December 2026",
+  "title": "Everything is open",
+  "items": [
+   "Every job is on the board from the start, in the hospital, the hotel and Blackwater Station. The board scrolls: LB and RB jump five jobs.",
+   "All the gear is unlocked from the start: every gun, upgrade, coat, charm and pack, with plenty of supplies and materials. It refills each time you come back to the office.",
+   "Holding the button to banish an entity now works right away, even in the middle of a swing. Hits from the dead can't interrupt it, and you can stand a step further away.",
+   "Hold down on the D-pad to open the map. A tap still takes the weapon at the bottom of the wheel.",
+   "When the host starts a job, everybody else can say \"I'm ready\" with one button. The host can start without waiting.",
+   "Restarting a job shows a short loading screen and puts everybody back at the van."
+  ]
+ },
+ {
   "version": "0.6.1",
   "date": "December 2026",
   "title": "Four weapons and one item button",
