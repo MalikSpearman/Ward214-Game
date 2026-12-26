@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.6.4",
+  "date": "December 2026",
+  "title": "Everybody earns it",
+  "items": [
+   "When a job is finished, everybody in it gets full credit in their own save: the closed job, credits, loot, relics and what it opens next. That includes anyone who went down, joined late, or lost the connection and came back.",
+   "Progress is saved the moment it's earned, so a crash or the host leaving afterwards doesn't cost anyone their reward.",
+   "Once the entity has a name, everybody gets the leads to its anchors, not only the host.",
+   "What one person scans or finds out now counts for the whole team.",
+   "Two people using the same switch or tag at the same moment no longer undo each other.",
+   "Guests can suggest a job on the board, answer the phone, and use their workbench from the gear page.",
+   "If a level doesn't open, everybody goes back to the office instead of getting stuck on the loading screen."
+  ]
+ },
+ {
   "version": "0.6.3",
   "date": "December 2026",
   "title": "Better together",
