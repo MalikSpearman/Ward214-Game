@@ -1,5 +1,22 @@
 [
  {
+  "version": "0.6.5",
+  "date": "December 2026",
+  "title": "Playing together works",
+  "items": [
+   "Starting a job together through Steam no longer throws everybody out. While the host opens the next place, everyone waits on the loading screen and is let in on their own.",
+   "If the host drops out in the middle of a job, the job goes on. Someone else takes over as host and the rest reconnect by themselves, where they stood and with what they had. This is new and still being tested.",
+   "Ghosts no longer ignore bullets all the time. They fade for a few seconds as an ability, then turn solid again and can be hurt. Salt, light and the other tricks still bring them back early.",
+   "Once every anchor is treated, you can track the entity through the building with the EMF reader. The lights climb when you point it the right way.",
+   "The Surgeon has a new body and all new movement: how he walks, attacks, staggers and falls.",
+   "Guns now take light, medium or heavy bullets. Guns of the same kind share what you carry.",
+   "Occult weapons run on soul. You get it from the dead you put down and from readings.",
+   "The Operator goes through doors without getting stuck on the frame, and her switchboard explains itself better.",
+   "The Hotel Marguerite has new walls, floors, lights and a clearer map.",
+   "You can climb out of the pool in the hotel's cellar again."
+  ]
+ },
+ {
   "version": "0.6.4",
   "date": "December 2026",
   "title": "Everybody earns it",
