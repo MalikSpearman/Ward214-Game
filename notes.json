@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.6.7",
+  "date": "December 2026",
+  "title": "The Clinger fights back",
+  "items": [
+   "The Clinger has many new attacks and moves its whole body into them. You can break her front arms and her head.",
+   "Partway through the fight she grows extra arms and changes how she attacks. Her back arms can be broken too.",
+   "Two lamps over the operating tables can be shot to light them and burn her down.",
+   "Your own pack can carry up to two pouches: medical, ammo and scrap. Bags are now called packs.",
+   "While you carry a pack, the screen shows how to put it down.",
+   "For now, the office storage is filled with 999 of everything."
+  ]
+ },
+ {
   "version": "0.6.6",
   "date": "December 2026",
   "title": "Clearer light, steadier picture",
