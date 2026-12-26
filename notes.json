@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.7.1",
+  "date": "December 2026",
+  "title": "Floor by floor",
+  "items": [
+   "Your flashlight can be turned off. Tap the violet lamp's button for off and on, hold it to switch between white and violet light.",
+   "The Clinger has a new body: longer, heavier, paler, and it hangs lower.",
+   "The map lists the floors in a corner. Up and down on the D-pad steps through them, and only Back closes the map.",
+   "Lenora Reed now stands and is lit like the others in the menus.",
+   "Fixed a small hitch in her legs while walking and jogging.",
+   "Everyone in a co-op group needs the same version."
+  ]
+ },
+ {
   "version": "0.7.0",
   "date": "December 2026",
   "title": "It comes from any side",
