@@ -1,5 +1,27 @@
 [
  {
+  "version": "0.7.0",
+  "date": "December 2026",
+  "title": "It comes from any side",
+  "items": [
+   "Lenora Reed and the new fights are now in one game. Everyone in a co-op group needs the same version.",
+   "Lenora's locs now swing as she moves and fall with her when she goes down.",
+   "Fixed: you no longer pull out the starting pistol when it isn't in your weapon slots. With a teammate's pack on, you still use the pistol.",
+   "The Clinger climbs walls and crosses the ceiling. She can scuttle sideways or backwards, so it's harder to tell where she's going.",
+   "She has new attacks, including strings of up to five hits, lunges, and jumps from wall to wall before she dives at you.",
+   "The Mannequin has new attacks, combos and lunges. It can fill its room with other mannequins and trade places with them.",
+   "The Clinger's web is now always hair.",
+   "Every character walks and runs more naturally, with proper starts, stops and leaning. Press F9 to switch back to the old movement.",
+   "Pistols have new gunshot sounds.",
+   "Every time you get rid of an anchor, you hear the entity cry out in pain from where it is. The closer it is, the louder it sounds.",
+   "Rounds of all three kinds never run out in the office, and Mr. Dole now sells medium and heavy rounds too.",
+   "Each of the twelve hauntings has its own final action. Watch the prompt and hold Use before the entity recovers.",
+   "The Echo can interrupt selected hotel and station cases. Track its double with violet light in two different rooms while you investigate the main haunting.",
+   "A partly emptied drawer remembers how much you took when you return to the case. Bandages are picked up one at a time until your pack is full.",
+   "Physical enemies keep their injuries when you recover a case. A hit on an enemy that has already fallen cannot award another kill."
+  ]
+ },
+ {
   "version": "0.6.9",
   "date": "December 2026",
   "title": "Lenora Reed joins the team",
