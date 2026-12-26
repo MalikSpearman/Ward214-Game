@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.6.8",
+  "date": "December 2026",
+  "title": "Open every drawer",
+  "items": [
+   "Drawers, lockers, cabinets, safes and fuse boxes open now. You see what's inside, can look at it up close, and take one thing or everything.",
+   "There's about twice as much to find on all three maps, in more rooms.",
+   "New gear page with a picture of every item. Your pack has its own slot, and you can swap packs, clothes, pouches and weapons right there.",
+   "Wren is scared of the dead now. She calls out what she sees and where, runs and crouches down, and tells you when it's over.",
+   "The \"Always on\" microphone now works with quiet microphones, and Wren and your team hear quiet players better.",
+   "The hotel is brighter, the staff rooms have a new floor, and the Winter Garden, ballroom and beauty salon have more room to fight in.",
+   "When you have to find the nest or the right mirror, the game helps more the longer you look."
+  ]
+ },
+ {
   "version": "0.6.7",
   "date": "December 2026",
   "title": "The Clinger fights back",
