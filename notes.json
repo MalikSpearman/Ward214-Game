@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.6.1",
+  "date": "December 2026",
+  "title": "Four weapons and one item button",
+  "items": [
+   "Fixed a crash that could throw everybody out when a job started.",
+   "A weapon wheel with four places: tap a direction on the D-pad, or press 1 to 4, to take that weapon. Melee is always on the right.",
+   "Choose what goes in each place on the new Wheel page of the gun rack. Guns no longer take up room in your pack.",
+   "One button for your items: tap Y (or G) to use the one you picked. Hold it and press LB or RB to change, or use the mouse wheel.",
+   "With your melee weapon out, the aim button is a heavy attack.",
+   "Axes, cleavers and knives are held the right way round, with the edge forward.",
+   "The Clinger's elbows no longer fold in on themselves when it pulls its arms in."
+  ]
+ },
+ {
   "version": "0.6.0",
   "date": "December 2026",
   "title": "Together",
