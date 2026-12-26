@@ -1,5 +1,20 @@
 [
  {
+  "version": "0.6.3",
+  "date": "December 2026",
+  "title": "Better together",
+  "items": [
+   "Joining and loading a job together is much more reliable. A guest is no longer thrown out when several people arrive at once.",
+   "If somebody's game does crash, a short technical report goes to the host the next time you play together. It has no names or messages in it.",
+   "Entities now hunt the whole team. One person resting in a safe room no longer keeps the entity away from everybody else.",
+   "Guests see entities walk properly, hear and feel what is meant for them, and get hints for where they stand.",
+   "Everybody's violet lamp and flashlight now work on the entity, not only those of the person it is hunting.",
+   "PlayStation controllers now work without changing a setting in Steam.",
+   "The Clinger's legs no longer stretch when it is on the ground.",
+   "A heavy hit on an entity is no longer called \"Finish it\". Only banishing ends the job."
+  ]
+ },
+ {
   "version": "0.6.2",
   "date": "December 2026",
   "title": "Everything is open",
