@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.7.9",
+  "date": "December 2026",
+  "title": "On your feet",
+  "items": [
+   "New movement from motion-captured sets: walking, running, sprinting, starting, stopping, turning, crouching and stairs.",
+   "Smoother animation. Changes from one move to the next are softer.",
+   "Noa, Vesper, Vivian, Kenji and Cole have longer arms, so the new moves fit them.",
+   "A dead zombie lies where it fell for about three seconds, long enough to see the damage, and then turns to ash.",
+   "During quiet moments in the hospital, hotel and Blackwater Station, a chair can move, a locker can creak open or a figure can appear in a mirror. Searching the furniture still works.",
+   "Teammates can see the same room disturbance while only one investigator hears an answering knock or sees a familiar face. Includes five new sounds, directional captions and reduced effects."
+  ]
+ },
+ {
   "version": "0.7.8",
   "date": "December 2026",
   "title": "It is looking at you",
