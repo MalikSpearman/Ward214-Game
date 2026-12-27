@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.7.12",
+  "date": "December 2026",
+  "title": "Westbridge Mall",
+  "items": [
+   "New place: Westbridge Mall, a closed shopping mall with two floors, a food court, an arcade, a cinema, old shops and a parking garage.",
+   "Five new jobs in the mall, with the Mannequin, the Clinger, the Surgeon, the Orderly and the Porter.",
+   "Drawers, cabinets, lockers and tills in the mall open, and you can see what's inside before you take it.",
+   "The big shutter between the atrium and the east gallery can close on you. Crank it back up by hand, or go around.",
+   "Don't stay in the food court too long.",
+   "The bosses' attacks on the floor are new. Each boss uses its own things: falling glass, mirrors, straps and a bed, wheelchairs, gurneys, needles, live cables, doors, ice, chandeliers and records.",
+   "You see and hear them coming longer, and they hit harder and leave the floor broken."
+  ]
+ },
+ {
   "version": "0.7.11",
   "date": "December 2026",
   "title": "A new sidearm",
