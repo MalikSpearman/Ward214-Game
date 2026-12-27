@@ -1,5 +1,31 @@
 [
  {
+  "version": "0.7.13",
+  "date": "December 2026",
+  "title": "Haunted rooms, new weapon effects and co-op fixes",
+  "items": [
+   "The haunting director can move objects and play sounds in St. Agnes Hospital, the Marguerite Hotel, Blackwater Station and Westbridge Mall. Watch the furniture, lights and drawers.",
+   "Quiet stretches give you time to investigate. Some scares can target just one investigator, so teammates may see and hear different things.",
+   "Search a drawer during a haunting to take control of it immediately. The director gives it back without interrupting your search.",
+   "Two paired investigations at Westbridge Mall now let you follow the Echo alongside another haunting. Find voiceprints in separate rooms to prove the second presence.",
+   "Investigation feedback helps you track repeated searches and confirm evidence. UV controls support holding the key as well as the original wheel taps.",
+   "The Operator's tape, log and switchboard can be completed by a teammate. Scan for a finding, treat the anchors and interrupt the Operator to open the exit.",
+   "Sealing an entity can be interrupted and retried. Physical and spirit banishments now have different visual effects.",
+   "Flamethrower fire streams from the muzzle. Fire bottles leave burning pools and flames can keep hurting physical enemies after the first hit.",
+   "The Arc Lamp now shows a branching electrical beam as it fires. Gun flashes and recoil respond to the weapon you are using.",
+   "Career weapon practice and workshop improvements help with recoil. Career purchases use your scrap, and Free Play keeps its open gear selection.",
+   "On eligible physical enemies, arm damage weakens attacks and grabs, and leg damage affects movement. Some enemies can still lunge after losing the use of their arms.",
+   "Organic enemies show wounds and blood. Clockwork parts chip and spark. Players, investigators, ghosts and phasing enemies are excluded from limb separation.",
+   "Choose Off, Reduced or Full injury visuals locally. Damage and rewards stay the same for everyone. The Bandaged and Straitjacket enemies keep their outlines even when impaired.",
+   "Reduced effects soften scares and weapon feedback. The Laundry Press shakes the screen less.",
+   "Footsteps now sound different on wood, tile, dirt and metal. Sounds behind you are quieter and duller, and gunshots leave more room for ambient sounds.",
+   "New weapon sounds cover firing, handling, reloading and the flamethrower starting, sweeping and stopping.",
+   "Co-op fixes cover shared evidence, thrown items, downed teammates and pack recovery. Four-player hunts use the same timing rules for human and AI teammates.",
+   "The host can enable Wren recalls cases. After identification, Wren can draw on earlier Career results. The option starts off. You can also ask Wren to be quiet.",
+   "Loading improvements prepare more props and effects before you enter a location, including water effects at the hotel and Blackwater Station."
+  ]
+ },
+ {
   "version": "0.7.12",
   "date": "December 2026",
   "title": "Westbridge Mall",
