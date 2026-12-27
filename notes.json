@@ -1,5 +1,25 @@
 [
  {
+  "version": "0.7.16",
+  "date": "2026-12-27",
+  "title": "Six players, tougher hunts, gear upgrades",
+  "items": [
+   "Standard and Severe: bosses and creatures have more health and hit harder.",
+   "New: jackets for more health bars, stamina packs, and three upgrade levels for every gun.",
+   "Every level is a bit darker.",
+   "Up to six people can play together.",
+   "Shadows have sharper edges.",
+   "On Calm and Standard, there's no limit on how often you can be revived. Severe still has one.",
+   "When you're downed, you crawl twice as fast and turn faster.",
+   "The Bouquet hits less hard and no longer kills you in one hit from full health.",
+   "The shutter at Westbridge Mall no longer leaves an invisible wall for people who joined your game.",
+   "You can take items out of a pack on the ground: hold aim while you use it.",
+   "When The Unfinished drops in, it lands beside you and no longer inside you.",
+   "The Unfinished has its photo, trophy and relic in the clubhouse, and it counts toward your goals. Goals you've already been paid for stay paid.",
+   "The case board hint shows both buttons now: J opens your pack, and E turns to the case board. On a controller it's Create or View, then R1 or RB."
+  ]
+ },
+ {
   "version": "0.7.15",
   "date": "2026-12-27",
   "title": "One flashlight and darker levels, plus The Unfinished and The Bouquet",
