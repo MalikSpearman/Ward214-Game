@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.7.10",
+  "date": "December 2026",
+  "title": "Earn your guns",
+  "items": [
+   "After you die you can spectate. The camera follows a teammate, you turn it yourself, and you switch between teammates with the shoot and aim buttons.",
+   "You have twice as long to help somebody up.",
+   "In co-op everybody always sees the health of their teammates in the corner. It used to stay hidden until somebody was badly hurt.",
+   "Career: guns and melee weapons are earned now. Build them out of scrap at the gun rack, or buy them from Mr. Dole. After every job he has three guns and a melee weapon for you, at a higher price. In Free Play you still have all of them.",
+   "Career and Free Play each have their own weapon wheel. In Career you only see guns that are yours.",
+   "The shooting range has a list of every gun in the game. Pick one and try it, the rounds are free.",
+   "Dropping a teammate's pack has its own button: hold D-pad up, or press 5. It works in the office, too.",
+   "Fixed: a dead player's pack could turn up in the office, and whoever took it couldn't put it down again.",
+   "New aiming, firing and reloading moves for the pistol, and new walking and running moves with a rifle."
+  ]
+ },
+ {
   "version": "0.7.9",
   "date": "December 2026",
   "title": "On your feet",
