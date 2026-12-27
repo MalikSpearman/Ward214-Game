@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.7.7",
+  "date": "December 2026",
+  "title": "The building moves",
+  "items": [
+   "Curtains, sheets, straps, plastic strips, coats and roots hang loose now. They swing when you push through them, when something else does, and when a bullet goes past. Sometimes a draft moves them on its own.",
+   "The clues lie somewhere else every night. Each map has more than three times as many places for them, often several in one room.",
+   "You can find bandages to carry with you, in drawers and lying around. New: the trauma kit. It fills all four bars but takes much longer to use than a bandage. It's rare, and Dole sells one for each job if you can pay for it.",
+   "Monsters start to heal if nobody hurts them for 15 seconds. It's slow, and they only get back to the next quarter of their health: one you've beaten below half never gets past half again.",
+   "Hiding in the same place only works once. If you sit out a hunt in a locker and use that locker again, it comes straight for you the next time. After three hunts spent hiding, no locker is safe anymore.",
+   "Furniture and machines are solid in the hospital, the hotel and the station. You no longer walk through them.",
+   "The maps look richer: worn, uneven surfaces, water that mirrors the room and throws light on the ceiling, light that shines through cloth, and softer lamps.",
+   "Bullet holes in bodies are bigger and easier to see.",
+   "Everyone in a co-op group needs the same version."
+  ]
+ },
+ {
   "version": "0.7.6",
   "date": "December 2026",
   "title": "The new truck",
