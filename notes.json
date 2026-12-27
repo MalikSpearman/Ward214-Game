@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.7.11",
+  "date": "December 2026",
+  "title": "A new sidearm",
+  "items": [
+   "The starting pistol has a new model, a new sound and a bigger muzzle flash.",
+   "The pistol no longer comes with a lamp. You can add the Barrel Lamp at the workbench. It only changes how the gun looks.",
+   "Jobs you have finished are crossed out in pen on the board. You can still play them again.",
+   "On stairs you now keep your normal stride when you walk or run, so your feet no longer race.",
+   "Knees no longer fold backward when a foot lands out in front of you.",
+   "The mannequin is slower while it is crawling."
+  ]
+ },
+ {
   "version": "0.7.10",
   "date": "December 2026",
   "title": "Earn your guns",
