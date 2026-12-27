@@ -1,5 +1,32 @@
 [
  {
+  "version": "0.7.15",
+  "date": "2026-12-27",
+  "title": "The Unfinished and The Bouquet",
+  "items": [
+   "New entity: The Unfinished. It starts out crawling, and it learns by looking at you. The longer it can see you, the more it looks like a person.",
+   "You can meet The Unfinished in all four places, in four new jobs. When you hear something tear, look for the black opening, because that's where it's going to come out. Salt closes it.",
+   "New entity: The Bouquet. Nora Finch did the flowers at the Marguerite Hotel, and she's still asleep there. Dozens of arms do the rest.",
+   "Two new jobs with her: \"The last warm room\" at the hotel and \"One cutting, warm\" at Westbridge Mall. You don't banish her. When she's down, untie her ribbons one by one, and watch out for her hands.",
+   "Her face is her weak spot. Hit it too often and her hands cover it, and hits there do 90% less damage until they open. A heavy blow or a camera flash opens them early.",
+   "Guns from the rack fire with their full sound again. Their shots had gone missing, so all you heard was a dull echo. Shotguns no longer cut off every other sound.",
+   "The Undertow swims now, and she's faster in the water and for six seconds after she leaves it. She also stalks you with only her eyes above the water.",
+   "The Surgeon moves better, with a new skeleton. He, the Mannequin and the Undertow have small habits of their own, and their own way of noticing you and losing you.",
+   "The dead have voices now. They whisper when furniture moves by itself, they talk to you out of the dark, and sometimes one of them screams. Every line has a caption.",
+   "Every scare has its own sounds now: chairs, drawers, beds, mirrors, windows, taps, the TV and more.",
+   "Drawers, doors and lids you can search light up briefly when you come close. Med kits and ammo do too.",
+   "Every gun shows the type of ammo it takes, on the rack, at the vendor and in your gear.",
+   "The home base has a new inside, with more furniture, more lamps and more to look at in every room. The blinds are open, too.",
+   "The hospital courtyard and front doors, the hotel and the station street now have real buildings and skies outside instead of flat pictures.",
+   "Fire, flame, fire bottle and truck sounds (doors, starting and driving) are now made from real recordings.",
+   "The flamethrower looks new: the stream bends when you swing it, goes around bodies and along walls, and leaves flames behind.",
+   "Two new kinds of entity can turn up in cases: a demon that heals until you learn its bargain, and an eldritch thing that nothing can kill, only push away.",
+   "The Arc Lamp fires living lightning that jumps, forks and wraps around what it hits, and it does some energy damage now.",
+   "Bosses now have new banishings: one for spirits and one for flesh.",
+   "The Clinger can lose a front arm, has a new hold attack and a new finish. There are new weapon habits to fit at the bench, and a new boss weapon, the Rafter."
+  ]
+ },
+ {
   "version": "0.7.13",
   "date": "December 2026",
   "title": "Haunted rooms, new weapon effects and co-op fixes",
