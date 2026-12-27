@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.5",
+  "date": "December 2026",
+  "title": "Side to side",
+  "items": [
+   "The Clinger's head only whips from side to side now. It no longer turns upside down, so its neck stays where it belongs.",
+   "It still does that at random, every few seconds, and is still in between.",
+   "Everyone in a co-op group needs the same version."
+  ]
+ },
+ {
   "version": "0.7.4",
   "date": "December 2026",
   "title": "Upside down",
