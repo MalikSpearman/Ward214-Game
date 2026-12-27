@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.7.6",
+  "date": "December 2026",
+  "title": "The new truck",
+  "items": [
+   "The old van is gone. You now ride in a big armored LAMPLIGHT truck with a ramp down to the ground, desks, crew seats and gear shelves inside.",
+   "The tip in the bottom left now stays there once it shows up, so you can read it when you're ready. It steps aside during a hunt.",
+   "The Clinger tilts its head clockwise and counterclockwise, and no longer turns it to the side.",
+   "Everyone in a co-op group needs the same version."
+  ]
+ },
+ {
   "version": "0.7.5",
   "date": "December 2026",
   "title": "Side to side",
