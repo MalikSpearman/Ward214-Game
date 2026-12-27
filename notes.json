@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.7.2",
+  "date": "December 2026",
+  "title": "She bends where she should",
+  "items": [
+   "Fixed: the Clinger's legs and arms now bend at her joints, without long stretched pieces.",
+   "Her skin looks pale in cold light.",
+   "She can pounce off a wall.",
+   "When she grabs you, the camera looks over her shoulder.",
+   "Everyone in a co-op group needs the same version."
+  ]
+ },
+ {
   "version": "0.7.1",
   "date": "December 2026",
   "title": "Floor by floor",
