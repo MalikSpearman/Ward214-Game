@@ -2,8 +2,14 @@
  {
   "version": "0.7.15",
   "date": "2026-12-27",
-  "title": "The Unfinished and The Bouquet",
+  "title": "One flashlight and darker levels, plus The Unfinished and The Bouquet",
   "items": [
+   "Rooms without power are much darker now, most of all on the lowest floors. Turn the power on at a fuse box and the lights of that wing come back. The mall has four fuse boxes now.",
+   "You have one flashlight, and F turns it on and off. The light on your gun no longer turns on by itself, it makes your flashlight brighter instead.",
+   "You can open your pack during a job: move things, drop them for a teammate, or put them in the safe pocket. On a controller, press Create or View. On a keyboard, press J.",
+   "The Orderly's charge is wider, and you can push the freed wheelchair yourself.",
+   "EMF readings always start now when you stand right next to the thing.",
+   "New sounds for searching drawers, lockers and boxes, and for picking things up.",
    "New entity: The Unfinished. It starts out crawling, and it learns by looking at you. The longer it can see you, the more it looks like a person.",
    "You can meet The Unfinished in all four places, in four new jobs. When you hear something tear, look for the black opening, because that's where it's going to come out. Salt closes it.",
    "New entity: The Bouquet. Nora Finch did the flowers at the Marguerite Hotel, and she's still asleep there. Dozens of arms do the rest.",
