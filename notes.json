@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.19",
+  "date": "2026-12-27",
+  "title": "Steam names in the clubhouse",
+  "items": [
+   "In the clubhouse everybody goes by their Steam name now: on the job board, in the team list, in voice chat and on the gear page.",
+   "The gear page really shows all your teammates now. Before, it still stopped at three."
+  ]
+ },
+ {
   "version": "0.7.18",
   "date": "2026-12-27",
   "title": "Choose your character in 3D",
