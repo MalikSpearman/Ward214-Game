@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.7.18",
+  "date": "2026-12-27",
+  "title": "Choose your character in 3D",
+  "items": [
+   "With five or six players, names no longer run off the job board or under the photo on the results page.",
+   "The gear page shows what all your teammates are bringing, not only the first three.",
+   "Choosing your character happens in a room now: Iris, Kenji, Lenora, Vivian and Cole are each busy with something, and they notice you. Press Triangle, Y or R to see all eight characters on the wall.",
+   "In a room with friends you can see who they're choosing."
+  ]
+ },
+ {
   "version": "0.7.17",
   "date": "2026-12-27",
   "title": "Three flames",
