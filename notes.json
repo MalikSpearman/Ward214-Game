@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.17",
+  "date": "2026-12-27",
+  "title": "Three flames",
+  "items": [
+   "When the Orderly straps you into his wheelchair, he takes you somewhere. Before, he sometimes just held you where you were.",
+   "The flamethrower has three flames now. Tap reload while you aim to switch: orange burns as before, green hurts spirits and finds them while they fade, and blue burns longest and stops healing, but it costs you debt.",
+   "Your own flames can burn you. Don't stand in them, and don't fire right at a wall."
+  ]
+ },
+ {
   "version": "0.7.16",
   "date": "2026-12-27",
   "title": "Six players, tougher hunts, gear upgrades",
