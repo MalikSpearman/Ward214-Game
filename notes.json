@@ -1,5 +1,34 @@
 [
  {
+  "version": "0.7.20",
+  "date": "2026-12-28",
+  "title": "Faster loading and new gear screens",
+  "items": [
+   "Six new weapons made out of the Surgeon, the Echo and the Clinger, a gun and a melee weapon each. In Career you build them from what they leave behind.",
+   "The Bouquet and The Unfinished have their own photos on the clubhouse wall now.",
+   "Cole's arms have proper muscles from every side, the back of the arm included, and his right wrist no longer tears when he aims.",
+   "Leaving on a job shows the truck driving out of the garage, and it opens much faster. You get in as soon as your own computer has loaded.",
+   "The clicking during the drive is gone.",
+   "When you leave on a job you hear the garage door, the engine starting and the truck pulling out, exactly in time with the picture.",
+   "Gas for the flamethrower is ammo now. Buy it from Mr. Dole or make it at home, and carry it in your pack.",
+   "New gear screens: pack, weapons, upgrades and shop side by side. Every part shows what gets better or worse, and locked upgrades show what they need.",
+   "Everybody holds their guns properly now: the right hand closes around the grip, the finger goes to the trigger only when you aim, and the left hand goes around the front of the gun. This covers the pistol, all the guns on the rack, the special guns and the Flamethrower.",
+   "The two bolt-action sniper rifles stay level in your hands while you work the bolt.",
+   "You can sprint with your gun in your hands. It no longer goes on your back as soon as you start running.",
+   "Cole's arms are rebuilt: real shoulder, biceps, triceps and forearm muscles, the right length, and elbows that bend in the right place.",
+   "Four pistols are now fired with one hand: Old Money, Night Table, Distress Call and Last Word. Your arm stays on the target while your body moves under it. The other pistols are held with both hands, the support hand wrapped around the shooting hand and the arms out in front.",
+   "A new job at Westbridge Mall: something big walks there at night, and it drags chains.",
+   "The Hellhound has its own voice: growls, barks, chains and breath. When it pins you down, you fight back with your hands and feet.",
+   "Jackets, stamina packs, materials and more have real models and pictures in the menus.",
+   "Ward 214 now shares your Steam name and play times with the developer. You can turn this off in Settings.",
+   "New breathing for you and your team: calm, scared, out of breath, hurt and hiding.",
+   "The Clinger now sounds like a huge, heavy spider, and you hear every leg where it comes down.",
+   "New combat knife as the starting weapon. The old sword looks much better and stays with everyone who already had it.",
+   "The truck no longer has see-through parts.",
+   "It doesn't rain every night any more. Most nights are dry, some have light rain, and jobs marked Heavy rain still pour. The rain sounds, the thunder and the drops on the windows go with it."
+  ]
+ },
+ {
   "version": "0.7.19",
   "date": "2026-12-27",
   "title": "Steam names in the clubhouse",
