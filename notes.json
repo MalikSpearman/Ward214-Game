@@ -1,5 +1,29 @@
 [
  {
+  "version": "0.7.25",
+  "date": "2026-12-29",
+  "title": "New rooms that change every job, talking faces, damage numbers, and entities you can kill early",
+  "items": [
+   "Blackwater Station: the ticket hall, the west gates, the cafe, the pump room and the street entrance have far more detail. Every job they look different: sometimes tidy, sometimes worn, sometimes wrecked, with lamps that are out or hang from their cables.",
+   "St. Agnes Hospital: Admissions, Ward A, the north corridor and the chapel have far more detail. Every job they look different: sometimes kept, sometimes worn, sometimes wrecked, with a ceiling that has come down or beds pushed against a door.",
+   "St. Agnes Hospital: the south hall, the west hall, Ward B and the nurses' station have far more detail and look different every job too: a wall that has come down on the waiting seats, a laundry chute that has burst through the ceiling, a roof that has fallen in on the beds.",
+   "Blackwater Station: the kiosks, the newsstand, the closed arcade and the washrooms look different every job too, from tidy to wrecked. The arcade machines show their signs again.",
+   "St. Agnes Hospital: the day room, the canteen, the morgue and the operating theatre have far more detail and look different every job too: a birthday nobody finished and a tree through the roof, a water tank that has crashed into the canteen, a wall of drawers that has come down in the morgue.",
+   "Westbridge Mall: almost every shop and hall has far more detail, and it lies differently every job. The atrium, the food court, the toy shop and the video arcade can be kept, worn or wrecked: a glass roof that has come down beside the fountain, a ceiling lying across the tables, crushed shelves of toys, dead arcade machines.",
+   "Iris, Kenji, Lenora, Vivian, Cole and Wren now move their mouths when they speak, and they blink.",
+   "The outside of the hospital now matches what you see from its windows. The van is parked at the real front doors.",
+   "Damage numbers now show every time you hurt something, in boss fights and on small creatures too. Shotguns show one number for each pellet.",
+   "You can kill an entity before its anchors are treated. It comes back after about 10 seconds, weaker each time: 75%, 50%, then 25% health. Treat every anchor to end it.",
+   "Every pack holds about 25% more. The normal pack has ten spaces now, and the Porter's frame has fifteen.",
+   "When something copies you, the game now tells you plainly what to do about it.",
+   "The dead sound the way they did before.",
+   "Zombies have clouded, bloodshot eyes now and no longer blank white ones.",
+   "The Clinger's forearms have real muscles now.",
+   "The dead have more to say, and every place has its own voices.",
+   "New: the Silhouette. A shadow on the wall that isn't yours. She may turn up in any job. Shoot the light in her chest, or hold the violet lamp on her."
+  ]
+ },
+ {
   "version": "0.7.24",
   "date": "2026-12-29",
   "title": "Guns point where you aim, and everybody's hair moves",
