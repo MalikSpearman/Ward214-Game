@@ -1,5 +1,31 @@
 [
  {
+  "version": "0.7.21",
+  "date": "2026-12-28",
+  "title": "Guns that hit harder",
+  "items": [
+   "A new eldritch creature, The Many, is in the works.",
+   "Every shot is seen now: a flash, a bullet in flight and a hit that match the core of the gun. Bullet holes glow in the same colour for a second.",
+   "All guns of the rack hit harder in the ear, and every core has a firing sound of its own.",
+   "Two more cores at the gun rack. The Séance lens glows brighter as a spirit comes near. The Red seal takes one deadly hit for you, then breaks, and the next hunt comes sooner.",
+   "Every gun and melee weapon has been cleaned up: crisp paint, polished wood, cut panel lines, a real bolt in the breech, and a name stamped on the left side.",
+   "The Mourner has fifteen new attacks, and one of them buries you.",
+   "Thirty new weapons, a gun and a melee weapon for every other entity. In Career you build them from what they leave behind.",
+   "New sound for the quiet of the rooms, the rain and the ride to a job.",
+   "The Hellhound stays black when you shine a light on it, and its smoke is soft now.",
+   "Bullet cases sound different on tile, concrete, wood, metal and carpet, and pistol, rifle and shotgun cases each have their own sound.",
+   "Break one of the Hellhound's chains and it comes off for good, with the links scattering over the floor. Hit it hard and fast and it vanishes in smoke. Its moves flow into each other now.",
+   "The Hellhound's chains now use recordings of real chains.",
+   "Teammates now fight for their lives: they split up, run, dodge, shoot back, bandage themselves and find their way back to you. In quiet moments they point out ammo, medicine and supplies. Entities and the dead treat them as real targets, also in the last fight.",
+   "New footsteps on every floor, new sounds for shoes, clothes, dodging and wading.",
+   "The title music and the music of the hunt are played on real instruments now. New heartbeat and menu sounds.",
+   "Dashing moves your arms now, with empty hands, a blade, a pistol or a long gun.",
+   "New sounds for hits, falls, blades, bullets and the Arc Lamp, and shots sound like the room you are in.",
+   "The voices on the radio are cleaner.",
+   "New menu sounds: the keys of an old tape recorder."
+  ]
+ },
+ {
   "version": "0.7.20",
   "date": "2026-12-28",
   "title": "Faster loading and new gear screens",
