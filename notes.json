@@ -1,5 +1,35 @@
 [
  {
+  "version": "0.7.29",
+  "date": "2026-12-29",
+  "title": "New rooms in St. Agnes, Blackwater Station and the Grand Hotel",
+  "items": [
+   "Blackwater Station: all six platforms, the switch room, the street stairs and the east gates have far more detail and look different every job, from tidy to wrecked, each with a disaster of its own.",
+   "Modelled beam that moves by itself.",
+   "New sword model, picture, name and purple hit flash. The combat knife is unchanged.",
+   "St. Agnes Hospital: X-ray, hydrotherapy, intensive care, the pharmacy and the records have far more detail and look different every job too: films that caught fire in their box, an iron lung torn open, shelves that fell like cards, and a nest of paper somebody built among the files.",
+   "The Grand Hotel: the lobby, the bar, the dining room and the ballroom have far more detail, and they lie differently every job. They can be kept, worn or wrecked: chandeliers that slip on their chains, a lamp column across the luggage, a bathtub that came through the ceiling of the bar, the china dresser caught half way by a laid table, a tall mirror left leaning on the stacked chairs.",
+   "The zombies are new: more kinds, and stronger ones that take two to three times as much. Under the skin there is meat, bone and guts, and you can shoot, slice and blow it out.",
+   "An entity you killed early always finds its way back while its anchors aren't treated.",
+   "Needs hospitalrooms4 in first. Looked at in Blender only, not in Unreal",
+   "Blackwater Station: the control room with its great line board and signal levers, the station master's panelled office with his safe, the ticket office with its brass windows and ticket press, the break room and the locker room have far more detail and look different every job, from tidy to wrecked. A flickering street lantern lights the stairs to the street.",
+   "Open mouths look right now: you see the teeth, the tongue and a dark red inside instead of a black hole.",
+   "Damage numbers are larger and no longer cover each other.",
+   "Needs hospitalrooms5 in first. Looked at in Blender only, not in Unreal",
+   "The Grand Hotel: the promenade, the winter garden, the kitchen and the residents' lounge have far more detail, and they lie differently every job. They can be kept, worn or wrecked: a winter garden that runs wild, freezes and loses its tallest palm, a copper hood that came down on the cooking block, a Christmas tree across the billiard table, a brass bed and a concert piano under holes in the ceiling, guests of porcelain that turn away from you.",
+   "Blackwater Station: the left luggage with its towers of suitcases, the staff passage and the emergency passage have far more detail and look different every job, each with a disaster of its own.",
+   "Needs hospitalrooms6 in first. Looked at in Blender only, not in Unreal. Second version: the wave in the laundry is made of cloth now",
+   "Blackwater Station: the west and east stairs, the signal cabin, the track crew's room and the old store have far more detail and look different every job, each with a disaster of its own.",
+   "Needs hospitalrooms7 in first. Looked at in Blender only, not in Unreal",
+   "In a hunt your teammates stay in the fight, and their shots can pull the boss off you even up close.",
+   "The Grand Hotel: the guest floor has far more detail, and it lies differently every job. It can be kept, worn or wrecked: a corridor barred with the furniture of four rooms, a wall of clocks that all say ten to twelve, a wedding dress that hangs in the air, a doll's house of the hotel itself that has split in two, and a table with four chairs that stands on the ceiling.",
+   "Your investigators now earn experience and levels from jobs, up to level 50.",
+   "The winter garden of the Grand Hotel runs smoother.",
+   "The Hellhound's coat stays black when a warm light falls on it.",
+   "The Grand Hotel: the rooms you walk through first have far more detail, and they lie differently every job. They can be kept, worn or wrecked: a white bear that has burst open from the inside, an avalanche of letters, coats that stand in a ring, an aquarium that has broken, and big lamps for a New Year that never came."
+  ]
+ },
+ {
   "version": "0.7.28",
   "date": "2026-12-29",
   "title": "Someone else is in here",
