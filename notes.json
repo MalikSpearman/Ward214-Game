@@ -1,5 +1,20 @@
 [
  {
+  "version": "0.7.35",
+  "date": "2026-12-29",
+  "title": "Voices echo in the room they are spoken in",
+  "items": [
+   "Mercy is in the game files, but she has no contract yet.",
+   "Westbridge Mall: the cinema, the restrooms, the stockroom and two more rooms are laid out anew and look different every job, from kept to wrecked.",
+   "Voices now echo with the room they are spoken in, from a small office to a tunnel. Outside they stay clear.",
+   "Room 214: what hangs in the air is now held up by straps, and everything loose lies on the floor.",
+   "The guard zombie now looks properly dead.",
+   "Walking into things on the floor knocks them over, and the creatures can hear it. Crouch to pick your way past.",
+   "Hits on the dead land harder: deeper gore and bone sounds, more blood and more knockback.",
+   "Twelve jobs have new texts: these places are abandoned, and the people who call know it."
+  ]
+ },
+ {
   "version": "0.7.34",
   "date": "2026-12-29",
   "title": "Colours are back, crouching on the move, nothing floats over the stairs",
