@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.23",
+  "date": "2026-12-28",
+  "title": "Controller buttons",
+  "items": [
+   "Controller buttons are drawn as they look on the pad.",
+   "In a hunt, teammates who aren't being chased come back to take a shot and draw the entity off you.",
+   "A long gun swings more clearly when you dash."
+  ]
+ },
+ {
   "version": "0.7.22",
   "date": "2026-12-28",
   "title": "Boss secrets and clearer sound",
