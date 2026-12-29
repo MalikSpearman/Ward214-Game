@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.7.36",
+  "date": "2026-12-29",
+  "title": "Mercy's job at St. Agnes, guns level up, and new rounds",
+  "items": [
+   "Guns with a scope: while aiming, press Switch shoulder (V), or click the right stick on a gamepad, to aim without the scope. The game remembers it for that gun until you switch back.",
+   "Your ability now sits beside your health bar as a small ring: it fills while it recharges, counts down the seconds, and lights up when it is ready.",
+   "The skill tree now starts with your ability and branches from there. Hold to learn a skill: blood runs into it and closes the ring. New line icons and sounds, and the character screen shows what each investigator's ability does.",
+   "Your pack now looks like a real inventory with pictures, and you can drop a whole stack at once with Q (LB on a controller).",
+   "New gear: three jackets, three pairs of boots, three charms, three pouches and three new packs, each with its own perk.",
+   "Attachments now cost scrap, once, and then they fit every gun they are made for. What is on your guns today stays yours. Guns level up when you do damage with them, and higher levels open better attachments. Every attachment changes your gun a lot more. New: nine kinds of rounds for every gun, from quiet loads to grave dust, each with a price to pay.",
+   "Steps in puddles sound like water now, not like a click.",
+   "Doors you can open and close. The dead creak them, pull them shut or slam them, and monsters burst through them.",
+   "St. Agnes: the telephones outside room 214 hang loose from the ceiling now. They swing, you push them aside, and they clack against each other."
+  ]
+ },
+ {
   "version": "0.7.35",
   "date": "2026-12-29",
   "title": "Voices echo in the room they are spoken in",
