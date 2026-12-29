@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.26",
+  "date": "2026-12-29",
+  "title": "A new flamethrower beam and the Silhouette",
+  "items": [
+   "The practice range: endless ammo, and your own ammo back when you leave.",
+   "The starting sword has its own picture everywhere.",
+   "Screams and voices now come from where an entity is, not from where it was when it started screaming. This goes for every entity, the dead and your teammates."
+  ]
+ },
+ {
   "version": "0.7.25",
   "date": "2026-12-29",
   "title": "New rooms that change every job, talking faces, damage numbers, and entities you can kill early",
