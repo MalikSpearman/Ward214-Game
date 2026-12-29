@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.7.24",
+  "date": "2026-12-29",
+  "title": "Guns point where you aim, and everybody's hair moves",
+  "items": [
+   "Everybody's hair now moves by itself when they walk, run and stop, and each of Lenora's locs swings on its own.",
+   "Weapon slots show keys 1 to 4. Keys 5 to 0 pick items; the Chalk Doll no longer has key 7 to itself.",
+   "Guns made from entities, like the Hellhound shotgun, now point where you aim. Some of them were held towards the sky.",
+   "The job at Harlow Estate now shows on the board. Its map was missing from the last two updates."
+  ]
+ },
+ {
   "version": "0.7.23",
   "date": "2026-12-28",
   "title": "Controller buttons",
