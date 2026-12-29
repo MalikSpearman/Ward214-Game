@@ -1,5 +1,22 @@
 [
  {
+  "version": "0.7.37",
+  "date": "2026-12-29",
+  "title": "Mercy's job, a running slide, and new rooms",
+  "items": [
+   "Westbridge Mall: seven more rooms fall apart in four steps, quietly. Fewer lamps burn than before.",
+   "A new job at St. Agnes: a patient who can't walk was seen standing at a window. Mercy is waiting for you in ward B. Keep the patient alive and you get an extra favor.",
+   "Grand Hotel: the pantry, both galleries, the drive, the stairs and the lifts have their own things now, and they change as the place falls apart.",
+   "Walking and running are much smoother. When you tilt the stick only a little, your character takes small steps, and nothing stutters when you slow down, speed up or walk in a curve.",
+   "The skull sculpture in the crypt is gone; the bones of the sisters lie there now.",
+   "You find more scrap when you search: usually 1 piece, sometimes 2 or 3, rarely 4, and very rarely 5. Cash registers always have some coins in them.",
+   "Vivian has a running kick of her own: she leaps, the boot goes in at chest height, she lands on her hip with one hand on the floor and pushes herself back up.",
+   "Westbridge Mall: six rooms have quieter endings, from the gumball machines to the cinema screen.",
+   "Grand Hotel: eleven rooms tell quieter, stranger stories. The jokes are gone. So are the ones at the tailor in the mall.",
+   "Evidence can now turn up in any room that isn't a safe room, on all four maps, and each room has six or seven places where it can be."
+  ]
+ },
+ {
   "version": "0.7.36",
   "date": "2026-12-29",
   "title": "Mercy's job at St. Agnes, guns level up, and new rounds",
