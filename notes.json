@@ -1,5 +1,33 @@
 [
  {
+  "version": "0.7.22",
+  "date": "2026-12-28",
+  "title": "Boss secrets and clearer sound",
+  "items": [
+   "Headphones: you now hear exactly where a sound comes from: beside you, behind you, above you or behind a wall. In the Sound settings you can switch to Speakers.",
+   "Fixed: walking, side-stepping and backing up with a gun out no longer twists the waist and legs in ways a body cannot turn.",
+   "The thermal reader no longer keeps tinking: switching the lamp puts it away, it is silent while aiming, and its tick is softer.",
+   "Secret banishings: every boss has a way of its own to be found",
+   "Boss drops are big glowing souls on the floor. Every player gets their own.",
+   "New sounds for the rooms, doors, lamps and lockers. The three records and the music after a hunt are played by real instruments.",
+   "New sounds for the hunt, the Mourner and the Surgeon.",
+   "Every weapon, gun part, upgrade and item now says in plain words what it does.",
+   "New sounds for the tools in your hands and for every clue you find.",
+   "New sounds for the dead patients and the doctor.",
+   "New sounds for the Echo, the Nest and the Orderly.",
+   "New sounds for the Operator, her switchboard and the Caller.",
+   "New sounds for the Porter, the Doorman and the Last Waltz. Her waltz is now played on a real piano and violin.",
+   "New sounds for Blackwater Station: the train, the pumps, the loudspeakers and your radio.",
+   "New sounds for the Conductor and the Undertow.",
+   "New sounds for the guns: every shot, reload and empty click.",
+   "New sounds for the strange guns, the EMF reader, turning pages, thunder, hard rain on the truck, and breaking bones.",
+   "Doors, knocks and whispers in the ward sound more real.",
+   "The dead are easier to understand, and they finish their sentences.",
+   "Pay, van, HUD and loot treat Harlow Estate as a hunt (W214Site::IsHunt). HasCase stays false there.",
+   "The Hellhound is black again, and he can truly vanish. His coat and chains had gone missing."
+  ]
+ },
+ {
   "version": "0.7.21",
   "date": "2026-12-28",
   "title": "Guns that hit harder",
