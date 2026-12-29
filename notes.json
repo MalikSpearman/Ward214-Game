@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.31",
+  "date": "2026-12-29",
+  "title": "Crash fix",
+  "items": [
+   "Fixed a crash that could close the game when a building opens."
+  ]
+ },
+ {
   "version": "0.7.30",
   "date": "2026-12-29",
   "title": "The waiting room, lost property and three more rooms of Blackwater Station",
