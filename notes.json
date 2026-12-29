@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.7.34",
+  "date": "2026-12-29",
+  "title": "Colours are back, crouching on the move, nothing floats over the stairs",
+  "items": [
+   "Westbridge Mall: five more rooms have changed, from the cinema stairs to the fitting floor. The tea in the east gallery is still hot.",
+   "Fixed shelves, boxes and furniture in the Mall, the Hotel and the Hospital that were covered in coloured squares.",
+   "The door that leads somewhere else now swings shut as a warning, and you pass through it into the dark instead of jumping.",
+   "The Grand Hotel: five more guest rooms, each with a guest of its own: one collected moths, one was a singer, one watched the moon, one put ships into bottles, one kept bees. The staff quarters, the linen room and the banquet pantry are new as well, and all of them lie differently every job, from kept to wrecked. In the cellars there are now tools, valves, shelves, fire hoses, crates and ladders along the walls, and more light to see them by.",
+   "Crouching and standing up while you move is now a smooth movement instead of a jump.",
+   "Westbridge Mall: papers, a ladder and crates no longer float over the cinema stairs."
+  ]
+ },
+ {
   "version": "0.7.33",
   "date": "2026-12-29",
   "title": "The hotel's drained pool and cellars, and five more places in the Mall",
