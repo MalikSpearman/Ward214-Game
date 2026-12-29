@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.7.33",
+  "date": "2026-12-29",
+  "title": "The hotel's drained pool and cellars, and five more places in the Mall",
+  "items": [
+   "New Skills page next to Upgrades: skill trees for Cole, Lenora, Iris, Kenji and Vivian. Your picks are saved.",
+   "Cole, Lenora, Iris, Kenji and Vivian now have an ability: press Tab, or LB and RB together. The fighting and movement skills work. Places marked Not in the game yet come later.",
+   "The Grand Hotel: the drained pool, the changing cabins, the boiler room, the laundry, the wine cellar, the ice cellar and the rooms of the night nurse and the night porter have far more detail, and they lie differently every job. They can be kept, worn or wrecked: a giant porcelain swimmer comes up through the floor of the pool, a furnace turns out to have a face, shirts crawl out of a washing machine, a vine grows eyes, somebody has stepped out of a block of ice, dolls operate on their nurse, and a game of chess has grown as tall as you.",
+   "Westbridge Mall: five more rooms have changed, from the west walk to the projection room. Mind the tide at the west stairs."
+  ]
+ },
+ {
   "version": "0.7.32",
   "date": "2026-12-29",
   "title": "Platform 0, seven more rooms of the Grand Hotel and the rooms behind the shops of the Mall",
