@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.7.30",
+  "date": "2026-12-29",
+  "title": "The waiting room, lost property and three more rooms of Blackwater Station",
+  "items": [
+   "Blackwater Station: the mother and baby room, the platform guard's room, the waiting room, lost property and the sluice have far more detail and look different every job, each with a disaster of its own.",
+   "Names of places keep their capital letters when you take a job.",
+   "Needs hospitalrooms8 in first. Looked at in Blender only, not in Unreal",
+   "Needs mallrooms in first. Looked at in Blender only, not in Unreal",
+   "The Grand Hotel: the staff passages, the linen store and the luggage room have far more detail, and they lie differently every job. They can be kept, worn or wrecked: rows of shoes that stand facing the wall, wheelchairs tied together with sheets, a dumb waiter opened from the inside, a sheet press that has caught a maid's dress, and a magician's box that was really sawn in half."
+  ]
+ },
+ {
   "version": "0.7.29",
   "date": "2026-12-29",
   "title": "New rooms in St. Agnes, Blackwater Station and the Grand Hotel",
