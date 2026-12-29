@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.7.27",
+  "date": "2026-12-29",
+  "title": "Scopes that zoom, crouching, and the copy of you",
+  "items": [
+   "Scopes really zoom now, and every sniper rifle has its own scope view.",
+   "You can crouch now with C or R3. Your steps are quieter and enemies have a harder time seeing you. It takes the place of lock-on, and the heavy attack is now on the middle mouse button.",
+   "The copy of you no longer just stands there. It sits on beds, on chairs and at desks, or goes through drawers. If your flashlight touches it, it screams and every enemy near you hears it. Use your violet light first and it's gone without a sound.",
+   "Something may copy you in any job now, but only rarely."
+  ]
+ },
+ {
   "version": "0.7.26",
   "date": "2026-12-29",
   "title": "A new flamethrower beam and the Silhouette",
