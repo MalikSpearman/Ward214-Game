@@ -1,5 +1,16 @@
 [
  {
+  "version": "0.7.32",
+  "date": "2026-12-29",
+  "title": "Platform 0, seven more rooms of the Grand Hotel and the rooms behind the shops of the Mall",
+  "items": [
+   "Blackwater Station: two papers at the west gates that lay out of reach can be picked up now.",
+   "Blackwater Station: platform 0 has a second platform overhead, the dead train has its lights on, and the tracks, the tunnels and the street look different every job.",
+   "The Grand Hotel: the telephones, the beauty salon, the smoking room, the switchboard, the manager's office and the great stairs have far more detail, and they lie differently every job. They can be kept, worn or wrecked: somebody wound up in telephone cords, three ladies whose hair never stopped growing, a stag that has climbed out of the wall, a web of switchboard cables, a child's bed inside the strongroom, and family portraits with nobody left in them. The magician's box in the luggage room is easier to see.",
+   "Westbridge Mall: the rooms behind the shops have changed. Do not queue at the time clock."
+  ]
+ },
+ {
   "version": "0.7.31",
   "date": "2026-12-29",
   "title": "Crash fix",
