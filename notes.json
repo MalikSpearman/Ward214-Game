@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.47",
+  "date": "2026-12-30",
+  "title": "Tougher enemies, Dead Ringer and better pings",
+  "items": [
+   "Online, loot is no longer split: if a friend takes something out of a drawer or picks up ammo or medicine, your own copy is still there for you",
+   "Every enemy has 75 percent more health. Bosses get tougher with every player in the session, up to six.",
+   "Kenji has a new ability: Dead Ringer. It pulls a spirit copy out of a creature and stuns the body for 3 seconds. The skills around it are changed to match."
+  ]
+ },
+ {
   "version": "0.7.46",
   "date": "2026-12-29",
   "title": "New looks for the abilities",
