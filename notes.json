@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.53",
+  "date": "2026-12-30",
+  "title": "Jog with a melee weapon",
+  "items": [
+   "Asked at 16:21: the jog needs to work like the sprint. No yes to release yet.",
+   "Goes with jogcarry. No yes yet."
+  ]
+ },
+ {
   "version": "0.7.52",
   "date": "2026-12-30",
   "title": "Melee run, Harlow job card, Iris arms",
