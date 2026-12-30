@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.43",
+  "date": "2026-12-29",
+  "title": "Long blades fit through doors",
+  "items": [
+   "Long blades are lifted upright when you go through a door, so they no longer cut through the door and the wall."
+  ]
+ },
+ {
   "version": "0.7.42",
   "date": "2026-12-29",
   "title": "New attachments for every pistol, and every skill works",
