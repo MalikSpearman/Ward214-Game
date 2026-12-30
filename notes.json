@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.52",
+  "date": "2026-12-30",
+  "title": "Melee run, Harlow job card, Iris arms",
+  "items": [
+   "Iris's arms have a better shoulder, elbow and wrist. Vivian's hair no longer has skin coloured strands.",
+   "Six jobs showed another job's title and story. Two at Harlow Estate no longer says St. Agnes Hospital or loads the hospital.",
+   "Running with a melee weapon now carries it low at her side. The run shipped in 0.7.50 but never showed."
+  ]
+ },
+ {
   "version": "0.7.51",
   "date": "2026-12-30",
   "title": "Highlight on everything you can search",
