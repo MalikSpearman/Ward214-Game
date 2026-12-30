@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.48",
+  "date": "2026-12-30",
+  "title": "Better pings, and Harlow Estate is Harlow Estate",
+  "items": [
+   "Better pinging: marks stay on the screen and show the way. Ping something you found and it pops up for everybody with its picture and name. Ping a friend's mark to say you're on your way, press twice for danger.",
+   "Two at Harlow Estate no longer shows St. Agnes Hospital while it loads or on the map page. The mall doesn't show the hospital while it loads any more either."
+  ]
+ },
+ {
   "version": "0.7.47",
   "date": "2026-12-30",
   "title": "Tougher enemies, Dead Ringer and better pings",
