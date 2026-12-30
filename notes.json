@@ -1,5 +1,17 @@
 [
  {
+  "version": "0.7.38",
+  "date": "2026-12-29",
+  "title": "A running slide, and holes in the walls",
+  "items": [
+   "Press crouch while you run to slide. All four main maps now have holes in some walls that you can only get through by crouching or sliding. Most of what hunts you doesn't fit and has to go around. Anything that crawls on the floor can come right after you.",
+   "Everyone runs into a fight in their own way: Cole drops his shoulder, Kenji strikes with an open palm, Iris goes in with a flying knee and Lenora kicks with both feet",
+   "With a long weapon in hand you now run low, with the weapon held out at your side",
+   "The Silhouette has her own sounds now. Listen for fingernails tapping on a wall.",
+   "Steps in puddles are light little splashes now"
+  ]
+ },
+ {
   "version": "0.7.37",
   "date": "2026-12-29",
   "title": "Mercy's job, a running slide, and new rooms",
