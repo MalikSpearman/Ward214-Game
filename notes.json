@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.49",
+  "date": "2026-12-30",
+  "title": "Sever the Dead title menu",
+  "items": [
+   "Sever the Dead has a new title menu with investigator backgrounds, a live Iris portrait on the farm and a Career / Free Play switch."
+  ]
+ },
+ {
   "version": "0.7.48",
   "date": "2026-12-30",
   "title": "Better pings, and Harlow Estate is Harlow Estate",
