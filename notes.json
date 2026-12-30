@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.7.50",
+  "date": "2026-12-30",
+  "title": "Iris portrait, scrap, melee running and character sheets",
+  "items": [
+   "Scrap is now a currency: one number instead of seven kinds of material. Everything you find in drawers and lockers adds to it, there's no carry limit, and every price is simply scrap. Your old materials are added up for you. You also no longer need an empty ampoule to catch an aura.",
+   "Every character now runs with their melee weapon in hand, held low at their side, no matter which weapon it is. Before, only long weapons did this, and weapons were often put away while you ran.",
+   "Harlow Estate and Westbridge Mall have their own loading pictures, and the end of the Harlow job now names both the Hellhound and The Many.",
+   "New: a character sheet. Hold I (or press both sticks in) to see who you're playing, your ability, the skills you've learned and how to answer an attack. It's also in the pause menu under My character.",
+   "The launcher now shows the Sever the Dead logo.",
+   "Iris returns to her original 2D portrait. Move the mouse to gently shift the farm behind her."
+  ]
+ },
+ {
   "version": "0.7.49",
   "date": "2026-12-30",
   "title": "Sever the Dead title menu",
