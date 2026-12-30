@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.51",
+  "date": "2026-12-30",
+  "title": "Highlight on everything you can search",
+  "items": [
+   "Everything you can search now gets the same short highlight. The old sparkle is gone."
+  ]
+ },
+ {
   "version": "0.7.50",
   "date": "2026-12-30",
   "title": "Iris portrait, scrap, melee running and character sheets",
