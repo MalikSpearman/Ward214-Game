@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.42",
+  "date": "2026-12-29",
+  "title": "New attachments for every pistol, and every skill works",
+  "items": [
+   "Every skill in all five trees works now. Throw the recorder as a lure, pull yourself up to a ledge, rip parts off a boss, get better deals at the store and find more in the drawers.",
+   "The eight pistols from the gun rack take far more attachments: tall, pull-loop and drum magazines, three new grips, lasers under the barrel, a steel weight and a slide block. Silencers and brakes fit on every pistol except the flare gun."
+  ]
+ },
+ {
   "version": "0.7.41",
   "date": "2026-12-29",
   "title": "Burning souls, and small fixes",
