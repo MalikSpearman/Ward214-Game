@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.40",
+  "date": "2026-12-29",
+  "title": "Every skill works",
+  "items": [
+   "Small fixes."
+  ]
+ },
+ {
   "version": "0.7.39",
   "date": "2026-12-29",
   "title": "Doors that open both ways, more working skills, and fair staggers",
