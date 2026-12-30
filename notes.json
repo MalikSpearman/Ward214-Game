@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.7.39",
+  "date": "2026-12-29",
+  "title": "Doors that open both ways, more working skills, and fair staggers",
+  "items": [
+   "A boss has to recover from a stagger before the next one can build up",
+   "The flamethrower does twice the damage.",
+   "Run into a shut door and it bursts open: your shoulder goes into it and whatever stood behind it is knocked back.",
+   "Gore: slashes and hammer blows now wound exactly where the weapon passes. Bullets peel more off the same spot with every hit, and blunt weapons crush.",
+   "The map now names the staff passage and other long thin corridors.",
+   "The stamina bar turns red when little is left. If you run yourself out of breath, you have to get three quarters of your basic stamina back before you can sprint again. A small mark on the bar shows where that is.",
+   "Doors swing both ways now. They always open away from you, whichever side you stand on, and you can burst through from either side. Opening one has a new animation: one press, your palm goes on the door, and you walk through without stopping.",
+   "25 more skills work in the skill trees: breaking out of grabs, faster revives, longer salt, quieter steps, cursed weapons and more. Damage skills now count with every gun you carry.",
+   "Skills for your team: harpoon a friend out of trouble, put a charm on the friend you look at, and get friends free with a flash.",
+   "Skills that sharpen your senses: hear a hunt before it starts, feel where the anchors are, hear creatures through walls, and get more out of every photo.",
+   "The running slide has its own sound."
+  ]
+ },
+ {
   "version": "0.7.38",
   "date": "2026-12-29",
   "title": "A running slide, and holes in the walls",
