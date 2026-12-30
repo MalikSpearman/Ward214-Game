@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.7.46",
+  "date": "2026-12-29",
+  "title": "New looks for the abilities",
+  "items": [
+   "Every skill on the skill screen is now marked as active (you trigger it) or passive (it works by itself)",
+   "Every ability now has its own animation and its own effect: the harpoon flies on a real line, Lenora knocks on the air and a ghostly fist answers, Iris raises the camera, Kenji holds out the recorder, and Vivian flips a coin",
+   "St. Agnes Hospital has far more to search: apothecary cabinets, bedside lockers, medicine carts, instrument and linen cupboards, filing cabinets and trunks, and every drawer and door opens"
+  ]
+ },
+ {
   "version": "0.7.45",
   "date": "2026-12-29",
   "title": "New packs, and the hotel's service stairs are fixed",
