@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.41",
+  "date": "2026-12-29",
+  "title": "Burning souls, and small fixes",
+  "items": [
+   "What an entity leaves behind is now a burning soul instead of a column of light."
+  ]
+ },
+ {
   "version": "0.7.40",
   "date": "2026-12-29",
   "title": "Every skill works",
