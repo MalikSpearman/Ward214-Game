@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.56",
+  "date": "2026-12-30",
+  "title": "Melee cores and gear perks",
+  "items": [
+   "Melee cores: make Ember, Surge, Leech or Grave in the Workshop, then press R on a melee weapon to fit one. Your blade glows with its colour.",
+   "Fully upgraded coats, boots and charms now have a perk of their own."
+  ]
+ },
+ {
   "version": "0.7.55",
   "date": "2026-12-30",
   "title": "Upgrades and monster ranks",
