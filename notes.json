@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.54",
+  "date": "2026-12-30",
+  "title": "The Workshop",
+  "items": [
+   "New Workshop screen in Career: make and equip weapons, guns, jackets, boots, charms, packs, pouches and items in one place.",
+   "The Weapons page now shows only what you own. Mr. Dole sells only the basics; the rest is made in the Workshop."
+  ]
+ },
+ {
   "version": "0.7.53",
   "date": "2026-12-30",
   "title": "Jog with a melee weapon",
