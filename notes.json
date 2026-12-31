@@ -1,5 +1,20 @@
 [
  {
+  "version": "0.7.57",
+  "date": "2026-12-30",
+  "title": "Weapons, pistols and Mercy",
+  "items": [
+   "Fixed: a friend's gun tune no longer counts twice in co-op.",
+   "Fixed: melee upgrades and cores now work on finishers, and no longer leak onto kicks or abilities.",
+   "Fixed: Iris's strobe now interrupts light attacks.",
+   "Fixed: a running kick no longer pulls your melee weapon out if you were not running with it.",
+   "Iris's strobe now flashes three times, and her one-shot bursts where it lands.",
+   "New: the revolvers, Last Word and Distress Call now have magazine choices: a speed loader for the revolvers, spare loops and a snap ejector. None of them add rounds.",
+   "Fixed: after you banish Mercy, the man no longer turns invisible.",
+   "Your weapon now goes away after a few quiet seconds, even while running, and no longer comes out by itself when an enemy is near."
+  ]
+ },
+ {
   "version": "0.7.56",
   "date": "2026-12-30",
   "title": "Melee cores and gear perks",
