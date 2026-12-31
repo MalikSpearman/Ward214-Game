@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.7.55",
+  "date": "2026-12-30",
+  "title": "Upgrades and monster ranks",
+  "items": [
+   "Upgrade anything you own in the Workshop: six levels in three ranks, Routine, Critical and Terminal. Press F (or X on a controller).",
+   "Beat a monster a few times and it comes back tougher, with better parts for your upgrades."
+  ]
+ },
+ {
   "version": "0.7.54",
   "date": "2026-12-30",
   "title": "The Workshop",
