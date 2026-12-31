@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.58",
+  "date": "2026-12-30",
+  "title": "Help him up",
+  "items": [
+   "New: after you banish Mercy, hold Use beside the man to help him."
+  ]
+ },
+ {
   "version": "0.7.57",
   "date": "2026-12-30",
   "title": "Weapons, pistols and Mercy",
