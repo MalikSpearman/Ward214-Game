@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.63",
+  "date": "2027-01-01",
+  "title": "The Demon Katana",
+  "items": [
+   "New weapon: the Demon Katana. Every demon you banish now leaves a Demonic Essence, and three of them make it in the Workshop. It has its own light and heavy combos, a charge attack, a sprint attack and a dodge attack. Every hit makes it stronger, but it drains your health while it's drawn. Strong attacks and the charge attack give some back."
+  ]
+ },
+ {
   "version": "0.7.62",
   "date": "2027-01-01",
   "title": "Blood that stays, hits with weight, guns that kick",
