@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.59",
+  "date": "2027-01-01",
+  "title": "Guns held properly",
+  "items": [
+   "Guns are held properly when you're not aiming: pistols low in both hands, rifles with the stock at the shoulder. Your first pistol now stays in your hands too."
+  ]
+ },
+ {
   "version": "0.7.58",
   "date": "2026-12-30",
   "title": "Help him up",
