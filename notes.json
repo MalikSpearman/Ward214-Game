@@ -1,5 +1,13 @@
 [
  {
+  "version": "0.7.64",
+  "date": "2027-01-01",
+  "title": "60 frames a second in the background",
+  "items": [
+   "When you play alone and another window is in front, the game holds itself to 60 frames a second and leaves the rest of your computer free."
+  ]
+ },
+ {
   "version": "0.7.63",
   "date": "2027-01-01",
   "title": "The Demon Katana",
