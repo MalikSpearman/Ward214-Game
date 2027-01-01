@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.7.60",
+  "date": "2027-01-01",
+  "title": "Aiko, Career replays and more dangerous zombies",
+  "items": [
+   "Use Tab, shoulder buttons or the tabs on the Career board to replay completed jobs. Guests can suggest a replay to the host.",
+   "The Cursed Blade faces the right way. Ember core fissures light up when drawn and extinguish on the hip.",
+   "Monsters can hear you from 20% farther away. Doors, quiet steps, silencing abilities and the microphone setting still matter.",
+   "Creatures see farther and have wider forward vision. Lighting your flashlight makes you even easier to spot. Cover, crouching and blind states still matter.",
+   "Aiko joins the investigators. Set an Onmyo Seal, lay a Salt Boundary, bless another investigator or place a Sanctuary. Use while sprinting to deliver her roundhouse kick.",
+   "Zombies can sidestep obstructions, close distance faster and switch between a close backhand, a two-handed shove and their previous attacks."
+  ]
+ },
+ {
   "version": "0.7.59",
   "date": "2027-01-01",
   "title": "Guns held properly",
