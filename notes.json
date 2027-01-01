@@ -1,5 +1,21 @@
 [
  {
+  "version": "0.7.62",
+  "date": "2027-01-01",
+  "title": "Blood that stays, hits with weight, guns that kick",
+  "items": [
+   "Footprints also show on rugs and mats.",
+   "Investigators have weight: a blow drives the body the way it came, a hard one makes you catch yourself with a step, and heavy landings nearby shake you on your feet",
+   "Every kind of gun now kicks and settles in its own way: pistols snap, shotguns shove your shoulder, sniper rifles heave. The view is back on target before the next shot, and spread and damage haven't changed.",
+   "The light of a gunshot now really reaches the walls and bodies around you, and it depends on what you fire. With Reduce flashing on it's a soft glow.",
+   "A hit, a headshot and a kill with a gun now each feel different.",
+   "Heavy rounds now knock bigger pieces and bigger holes out of walls, while shotgun pellets leave small ones.",
+   "Blood stays on you: spray from close fights, your own wounds and pools you walk through mark skin, clothes, boots and blades, dry dark, and partly wash off in rain and deep water.",
+   "Arms, shoulders, legs and chest of the investigators fill out with what they do, most of all Cole's and Kenji's",
+   "Legs no longer jump when you change direction several times in a moment"
+  ]
+ },
+ {
   "version": "0.7.61",
   "date": "2027-01-01",
   "title": "Tracks, rooms that react, real light and new boss movement",
