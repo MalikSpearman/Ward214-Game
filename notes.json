@@ -1,5 +1,19 @@
 [
  {
+  "version": "0.7.68",
+  "date": "2027-01-01",
+  "title": "The Demon Katana cuts in black",
+  "items": [
+   "New place: Hollow Cedar, a mountain shrine in Japan where nine children went missing in 1974.",
+   "Blood and sweat look different every time: mist, drops, lines off a blade, smears, soaking wounds and hand prints land where they really would, run down skin and soak into cloth, and everybody sweats in their own way when they run, fight or are afraid.",
+   "New place: Crescent Bay, an amusement park by the sea that closed in 1987. Two jobs there: One more than we had, and The last dance.",
+   "The Demon Katana now cuts in black: demonic slashes with a burning red edge, a trail off the blade, and bigger cuts for heavy, charged and drawn strikes.",
+   "Arms, wrists and knees now bend the way they should on every character, and hands no longer pass through the body. With the Demon Katana at the hip, the elbow of the hand on the sheath is drawn back behind you. Its first cut, charge, dash cut and dodge cut have new arm animation. Melee weapons trail behind you when you jog or run. You can hear the katana slide into its sheath.",
+   "Malik 20:48: demon katana shows a gun, all melee show a gun. Icon default was -1 (pistol); boss weapons only have _Plain art.",
+   "Malik 20:44. The rest-arm layer faded out above pace 300; now it stays."
+  ]
+ },
+ {
   "version": "0.7.67",
   "date": "2027-01-01",
   "title": "Two new jobs at the rebuilt Harlow Estate",
