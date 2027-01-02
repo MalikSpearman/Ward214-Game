@@ -1,5 +1,23 @@
 [
  {
+  "version": "0.7.69",
+  "date": "2027-01-01",
+  "title": "Career gets clearances and new job types",
+  "items": [
+   "Career now has three clearances: Routine, Critical and Terminal. Key jobs open urgent jobs that move you up, and the entities get tougher as you go.",
+   "New in Career: contracts. You already know the entity, so get ready before it comes.",
+   "New in Career: rescue jobs. Find the person still inside and walk them out the front door.",
+   "New in Career: proof jobs. Bring back a photo of it, its voice on tape and one reading, or a photo of what happened there, then get out.",
+   "Banish The Count at Hollow Cedar to unlock Glass Reed for all investigators in Career. The polearm has its own cuts, hand changes and evades. Free Play starts with it.",
+   "Choose Close under Graphics for a tighter third-person camera. Standard remains the default. Aiko wears her bag across her body from right shoulder to left hip.",
+   "The EMF reader points toward activity and available leads without filling in evidence. Boss pickups now check spent stacks before reporting a full pack.",
+   "The Demon Katana drains health only in hand. The weapon wheel follows the stick. R1 swaps shoulders outside a scope. R3 toggles a fitted scope while aiming.",
+   "Room visibility skips redundant checks and hides investigation props in unseen rooms.",
+   "Aiko stands correctly on the character screen.",
+   "Fixed the Ghost Train disappearing at close range in Crescent Bay."
+  ]
+ },
+ {
   "version": "0.7.68",
   "date": "2027-01-01",
   "title": "The Demon Katana cuts in black",
