@@ -1,5 +1,24 @@
 [
  {
+  "version": "0.7.67",
+  "date": "2027-01-01",
+  "title": "Two new jobs at the rebuilt Harlow Estate",
+  "items": [
+   "Aiko has a completely new model: a new face that blinks, looks around and talks, a brown bob that swings as she moves, and a cleaner uniform.",
+   "Blades no longer clank like metal when they cut into a body that shrugs the blow off.",
+   "The Completed page of the job board now shows which entity each finished job was about, with its picture, its weak point and how it hunts.",
+   "Your starting pistol is now the Room Key. You can upgrade it in the Workshop, level it up and put attachments on it like any other pistol.",
+   "The combat knife has its own card in the Workshop. You can upgrade it and fit a core.",
+   "The Workshop and the Weapons page now show the real damage of the Cursed Blade and every other weapon, with your upgrades included.",
+   "Mercy's voice is louder and carries across the room, and everything she and her patient say has subtitles.",
+   "The combat knife looks like a real one now: plain steel, black guard, rubber grip. It no longer glows gold.",
+   "Guns no longer puff smoke at the barrel, only the muzzle flash. Dust and smoke where the bullet lands stay.",
+   "Harlow Estate has been rebuilt as one open farm with a big wooden farmhouse. Two new jobs there: The night feeding and Four bells.",
+   "Hunts for the Clinger, Surgeon, Mourner and Orderly have a new step. Rooms now show what happened to the victim. Scan them or take photos, then write what happened on the case board to find out what the entity is holding on to.",
+   "Gamepad: hold D-pad left to open the weapon wheel, point at a weapon with the right stick, and let go to take it. A tap goes back to your last weapon. D-pad right is now the flashlight (hold it for violet light), R1 switches the camera shoulder, D-pad up gives orders or pings, and D-pad down opens the map."
+  ]
+ },
+ {
   "version": "0.7.66",
   "date": "2027-01-01",
   "title": "Harlow Estate rebuilt, and two new jobs",
