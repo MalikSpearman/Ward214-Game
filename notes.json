@@ -1,5 +1,20 @@
 [
  {
+  "version": "0.7.65",
+  "date": "2027-01-01",
+  "title": "Aiko's own artwork, her skills put right, and attacks that wait for your finger",
+  "items": [
+   "On a controller, pressing L1 and R1 together now only uses your ability. It no longer blocks or switches your light at the same time.",
+   "Aiko has her own artwork on the title screen, the character screen and her profile.",
+   "Aiko can now reach level 50, like everyone else. You keep every skill and point you already have.",
+   "All of Aiko's skills now do what they say, you can see where a ritual will go, and her skill page matches everyone else's, with new icons and clearer descriptions. Her seals also work better on bosses.",
+   "The new open farm has its wooden farmhouse, furnished rooms and real ground. Walk it with 'Walk the grey farm.bat'.",
+   "The title screen now moves for every character, not only Iris.",
+   "Footprints now show on worn rugs too.",
+   "Holding the attack button now goes straight into the charge. She no longer starts a swing first."
+  ]
+ },
+ {
   "version": "0.7.64",
   "date": "2027-01-01",
   "title": "60 frames a second in the background",
